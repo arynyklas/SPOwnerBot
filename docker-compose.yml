@@ -40,7 +40,7 @@ services:
       - mongo
     # mongo:8.0.34 (multi-arch index digest). Needs AVX: on Proxmox's default
     # kvm64 CPU type mongod dies with "Illegal instruction".
-    image: mongo:9.0.4@sha256:452bdaf2127b8ff851e31410a267809b9829eded219979f2210e7c7efb85a058
+    image: mongo:9.0.8@sha256:f3ab7aaf2a3e69494655e418eb450569a0bb6a1a913c3dc624245a0000bfaf4b
     restart: unless-stopped
     # No published ports and no auth: only the compose network reaches it.
     volumes:
